@@ -1,0 +1,11 @@
+Generated with the built-in image_gen tool. These are single particle textures, not an animation sheet.
+
+exhaust
+Use case: stylized-concept. Asset type: Unity particle texture PNG, one isolated sprite. Create a single pure white vertically elongated soft oval energy droplet, centered, bright opaque white core smoothly fading through translucent white to fully transparent edges. Width about 22% of canvas, height about 70%, subtly tapered at bottom. Flat emissive mask, no lighting scene. True transparent background, generous clear margins. No colored pixels, no black background, no checkerboard drawn, no text, no objects, no additional sparks. Square image.
+
+glow
+Use case: stylized-concept. Asset type: Unity particle texture PNG, one isolated sprite. Create a single centered circular soft glow mask. Pure white round core, smooth radial alpha falloff to fully transparent, glow occupies 65% of square canvas with fully transparent margins. RGB white and opacity encodes glow. Extremely smooth clean gradient. True transparent background. No scene, no objects, no text, no rays, no lens flare, no black background, no checkerboard drawn.
+
+spark
+Use case: stylized-concept. Asset type: Unity particle texture PNG, one isolated sprite. Create one centered vertical slender white energy streak, symmetrical top to bottom, thin bright white core, smoothly tapered pointed ends and soft translucent white edges. Length 70% of square canvas, width 5% of canvas with narrow halo at most 10%. Fully transparent generous margins, true transparent background. No color, no scene, no objects, no text, no other streaks, no black background, no checkerboard drawn.
+ 

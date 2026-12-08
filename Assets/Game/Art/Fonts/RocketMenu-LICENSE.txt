@@ -1,0 +1,4 @@
+Rocket Menu Regular
+Original Rocket Star font family, derived from Rocket Pixel.
+Free to use, modify, embed and redistribute, including commercial games.
+95 ASCII characters; no Vietnamese accents. Lowercase renders as capitals.

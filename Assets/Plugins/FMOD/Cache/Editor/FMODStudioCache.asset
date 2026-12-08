@@ -1,0 +1,456 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7807916394869021065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/player/star_pickup
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/player/star_pickup
+  Guid:
+    Data1: -1633744838
+    Data2: 1123970044
+    Data3: 596452024
+    Data4: -613227409
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 950
+--- !u!114 &-7077874717112686930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/Win&Lose/Lose sfx
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/Win&Lose/Lose sfx
+  Guid:
+    Data1: 748316890
+    Data2: 1181419768
+    Data3: -2099816564
+    Data4: -414331317
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2481
+--- !u!114 &-5285953563435107254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/menu bg music
+  m_EditorClassIdentifier: 
+  Path: event:/menu bg music
+  Guid:
+    Data1: 913899557
+    Data2: 1271809774
+    Data3: -102016081
+    Data4: 533021479
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 24032
+--- !u!114 &-5035269020491224558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/Mechanic/WarpPotal
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/Mechanic/WarpPotal
+  Guid:
+    Data1: 268225225
+    Data2: 1098512260
+    Data3: -579523939
+    Data4: 1063298134
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 550
+--- !u!114 &-4258437549562216616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/Win&Lose/Win sfx
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/Win&Lose/Win sfx
+  Guid:
+    Data1: 1385001798
+    Data2: 1098709981
+    Data3: 361498008
+    Data4: 967339661
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2690
+--- !u!114 &-3382432948083516642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/player/va_cham
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/player/va_cham
+  Guid:
+    Data1: -1126735845
+    Data2: 1303517467
+    Data3: 453076612
+    Data4: 472330646
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 290
+--- !u!114 &-2833694151803572807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/player/Move
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/player/Move
+  Guid:
+    Data1: 1562678921
+    Data2: 1149701077
+    Data3: 951282608
+    Data4: -1776179771
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6034
+--- !u!114 &-2000154969411697529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/Ui/Buttonclick
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/Ui/Buttonclick
+  Guid:
+    Data1: 707310435
+    Data2: 1118976028
+    Data3: -297852536
+    Data4: 2104822935
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 100
+--- !u!114 &-1168673256533003125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/bg music
+  m_EditorClassIdentifier: 
+  Path: event:/bg music
+  Guid:
+    Data1: -335528209
+    Data2: 1263461965
+    Data3: -174343550
+    Data4: 1991433804
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 60029
+--- !u!114 &-1010843769687406743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/player/death
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/player/death
+  Guid:
+    Data1: -248410467
+    Data2: 1162344821
+    Data3: -997034586
+    Data4: 1693139213
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: 6196669889003014511}
+  - {fileID: 3143177465927945426}
+  EditorEvents:
+  - {fileID: -1168673256533003125}
+  - {fileID: -3382432948083516642}
+  - {fileID: -7807916394869021065}
+  - {fileID: 6897997564006986250}
+  - {fileID: -4258437549562216616}
+  - {fileID: -2833694151803572807}
+  - {fileID: -1010843769687406743}
+  - {fileID: -7077874717112686930}
+  - {fileID: -5285953563435107254}
+  - {fileID: -2000154969411697529}
+  - {fileID: 7533704793315917147}
+  - {fileID: 8111492889726716926}
+  - {fileID: -5035269020491224558}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: 3143177465927945426}
+  StringsBanks:
+  - {fileID: 6196669889003014511}
+  cacheVersion: 131860
+  cacheTime: 639323622907731185
+  SerializableEventsDict:
+  - key: event:/bg music
+    index: 0
+  - key: event:/Sfx/player/va_cham
+    index: 1
+  - key: event:/Sfx/player/star_pickup
+    index: 2
+  - key: event:/Sfx/player/fuel_pickup
+    index: 3
+  - key: event:/Sfx/Win&Lose/Win sfx
+    index: 4
+  - key: event:/Sfx/player/Move
+    index: 5
+  - key: event:/Sfx/player/death
+    index: 6
+  - key: event:/Sfx/Win&Lose/Lose sfx
+    index: 7
+  - key: event:/menu bg music
+    index: 8
+  - key: event:/Sfx/Ui/Buttonclick
+    index: 9
+  - key: event:/Sfx/Mechanic/SizePortal
+    index: 10
+  - key: event:/Sfx/Mechanic/SpeedPortal
+    index: 11
+  - key: event:/Sfx/Mechanic/WarpPotal
+    index: 12
+--- !u!114 &3143177465927945426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: ../../fmod/rocket star/abc/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639323622907700642
+  FileSizes:
+  - Name: Desktop
+    Value: 1075200
+  Exists: 1
+--- !u!114 &6196669889003014511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: ../../fmod/rocket star/abc/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639323622907731185
+  FileSizes:
+  - Name: Desktop
+    Value: 1422
+  Exists: 1
+--- !u!114 &6897997564006986250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/player/fuel_pickup
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/player/fuel_pickup
+  Guid:
+    Data1: 2000270565
+    Data2: 1178960618
+    Data3: -1821151087
+    Data4: -720109342
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 676
+--- !u!114 &7533704793315917147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/Mechanic/SizePortal
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/Mechanic/SizePortal
+  Guid:
+    Data1: -1430234101
+    Data2: 1156107376
+    Data3: -1019448699
+    Data4: 1714804182
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 600
+--- !u!114 &8111492889726716926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Sfx/Mechanic/SpeedPortal
+  m_EditorClassIdentifier: 
+  Path: event:/Sfx/Mechanic/SpeedPortal
+  Guid:
+    Data1: 421002078
+    Data2: 1095647307
+    Data3: -678162513
+    Data4: 878343600
+  Banks:
+  - {fileID: 3143177465927945426}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 600

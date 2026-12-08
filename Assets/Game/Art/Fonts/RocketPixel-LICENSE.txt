@@ -1,0 +1,4 @@
+Rocket Pixel Regular
+Original font created for Rocket Star.
+You may use, modify, embed and redistribute this font, including in commercial games.
+ASCII characters only (no Vietnamese accents). Lowercase uses uppercase-style glyphs.
